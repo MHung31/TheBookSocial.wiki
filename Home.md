@@ -9,7 +9,7 @@ Noveltary serves as a space for users to read novels together with the added cap
 
 ## [Database Schema]
 
-## [Wireframes]
+## [Wireframes](https://github.com/MHung31/Noveltary/wiki/Wireframes)
 
 ## [API Documentation]
 
