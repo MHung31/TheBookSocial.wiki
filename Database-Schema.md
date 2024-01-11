@@ -1,1 +1,1 @@
-![image](https://github.com/MHung31/Noveltary/assets/121763161/bfa6a0b6-b2bb-4d9b-a7c0-856752d7413d)
+![image](https://github.com/MHung31/Noveltary/assets/121763161/cdd8de45-cad6-4b3e-8253-28a57b69994a)
