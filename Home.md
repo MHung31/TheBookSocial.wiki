@@ -15,7 +15,7 @@ Schema of the SQLAlchemy database
 ## [Wireframes](https://github.com/MHung31/Noveltary/wiki/Wireframes)
 Wireframes of the initial design of Noveltary
 
-## [API Documentation]
+## [API Documentation](https://github.com/MHung31/Noveltary/wiki/API-Documentation)
 API routes that return JSON and that will be used by the frontend routes for accessing the database from the backend
 
 ## [Redux States]
