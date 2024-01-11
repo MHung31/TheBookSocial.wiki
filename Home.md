@@ -5,7 +5,7 @@ Noveltary serves as a space for users to read novels together with the added cap
 
 ## [User Stories](https://github.com/MHung31/Noveltary/wiki/User-Stories)
 
-## [MVP List]
+## [MVP List](https://github.com/MHung31/Noveltary/wiki/MVP-List)
 
 ## [Database Schema](https://github.com/MHung31/Noveltary/wiki/Database-Schema)
 
