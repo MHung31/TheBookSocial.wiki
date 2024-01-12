@@ -20,7 +20,7 @@
 * As an authenticated user, I want to create a reaction for a specific comment
 * As a reaction owner, I want to be able to delete the reaction 
 
-### Reading Position
+### Bookmark
 * As an authenticated user, I want to remember my reading location for the book and it updates as I continue to read
 
 ### Friends
