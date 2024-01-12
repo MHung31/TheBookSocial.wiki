@@ -318,6 +318,52 @@ Returns all the favorite books of the current user.
     }
     ```
 
+## Comments
+
+### Get all comments for a book specified by id
+
+Returns all the comments for a book specified by id.
+
+- Require Authentication: true
+- Request
+
+  - Method: GET
+  - URL: /api/books/:bookId/comments
+  - Body: none
+
+- Successful Response
+
+  - Status Code: 200
+  - Headers:
+    - Content-Type: application/json
+  - Body:
+
+    ```json
+    {
+      "Comments": [
+        {
+          "id": 1,
+          "comment": "This is my favorite part!",
+          "createdAt": "2021-11-19 20:39:36",
+          "updatedAt": "2021-11-20 10:06:40"
+        }
+      ]
+    }
+    ```
+
+- Error response: Couldn't find a Book with the specified id
+
+  - Status Code: 404
+  - Headers:
+    - Content-Type: application/json
+  - Body:
+
+    ```json
+    {
+      "message": "Book couldn't be found"
+    }
+    ```
+
 ### Add a comment for a book specified by id
 
 Create and return a new comment for a book specified by id.
@@ -374,14 +420,109 @@ Create and return a new comment for a book specified by id.
     }
     ```
 
-### Bookmark
+### Edit a comment for a book specified by id
+
+Create and return a new comment for a book specified by id.
+
+- Require Authentication: true
+
+  - Method: PUT
+  - URL: /api/comments/:commentId
+  - Headers:
+    - Content-Type: application/json
+  - Body:
+
+    ```json
+    {
+      "id": 1,
+      "comment": "This is my favorite part",
+      "visibility": "Club1; Club2",
+      "flagged": false
+    }
+    ```
+
+- Successful Response
+
+  - Status Code: 200
+  - Headers:
+    - Content-Type: application/json
+  - Body:
+
+    ```json
+    {
+      "id": 1,
+      "comment": "This is my favorite part",
+      "visibility": "Club1; Club2",
+      "book_id": 2,
+      "user_id": 3,
+      "book_location": 56,
+      "flagged": false,
+      "createdAt": "2021-11-19 20:39:36",
+      "updatedAt": "2021-11-20 10:06:40"
+    }
+    ```
+
+- Error response: Couldn't find a Book with the specified id
+
+  - Status Code: 404
+  - Headers:
+    - Content-Type: application/json
+  - Body:
+
+    ```json
+    {
+      "message": "Book couldn't be found"
+    }
+    ```
+
+### Delete a Comment
+
+Deletes an existing Comment.
+
+- Require Authentication: true
+- Require proper authorization: Comment must belong to the current user
+- Request
+
+  - Method: DELETE
+  - URL: /api/comments/:commentId
+  - Body: none
+
+- Successful Response
+
+  - Status Code: 200
+  - Headers:
+    - Content-Type: application/json
+  - Body:
+
+    ```json
+    {
+      "message": "Successfully deleted"
+    }
+    ```
+
+- Error response: Couldn't find a Comment with the specified id
+
+  - Status Code: 404
+  - Headers:
+    - Content-Type: application/json
+  - Body:
+
+    ```json
+    {
+      "message": "Comment couldn't be found"
+    }
+    ```
+
+## Bookmark
+
+### Create bookmark
 
 Creates a reading position for the current user of book specified by id
 
 - Require Authentication: true
 
   - Method: Post
-  - URL: /api/books/:bookId/bookmark
+  - URL: /api/books/:bookId/session-bookmark
   - Headers:
     - Content-Type: application/json
   - Body:
@@ -418,9 +559,8 @@ Creates a reading position for the current user of book specified by id
 Updates and returns an existing reading position.
 
 - Require Authentication: true
-- Require proper authorization: Reading position must belong to the current user
+- Require proper authorization: Bookmark must belong to the current user
 - Request
-
   - Method: PUT
   - URL: /api/bookmark/:bookmarkId
   - Headers:
@@ -462,43 +602,6 @@ Updates and returns an existing reading position.
     ```json
     {
       "message": "Book couldn't be found"
-    }
-    ```
-
-### Delete a Comment
-
-Deletes an existing Comment.
-
-- Require Authentication: true
-- Require proper authorization: Comment must belong to the current user
-- Request
-  - Method: DELETE
-  - URL: /api/comments/:commentId
-  - Body: none
-
-- Successful Response
-
-  - Status Code: 200
-  - Headers:
-    - Content-Type: application/json
-  - Body:
-
-    ```json
-    {
-      "message": "Successfully deleted"
-    }
-    ```
-
-- Error response: Couldn't find a Comment with the specified id
-
-  - Status Code: 404
-  - Headers:
-    - Content-Type: application/json
-  - Body:
-
-    ```json
-    {
-      "message": "Comment couldn't be found"
     }
     ```
 
@@ -796,8 +899,7 @@ Update and return an existing Club.
 Delete an existing Club.
 
 - Require Authentication: true
-- Require proper authorization: Club must belong to the current user or the
-  Spot must belong to the current user
+- Require proper authorization: Club must belong to the current user
 - Request
 
   - Method: DELETE
@@ -902,7 +1004,7 @@ Add a book to an existing Club
 Delete an existing book by its specified id in a specified club id
 
 - Require Authentication: true
-- Require proper authorization: Club must belong to the current user or the
+- Require proper authorization: Club must belong to the current user
 - Request
 
   - Method: DELETE
@@ -1005,7 +1107,7 @@ Add a member to an existing Club
 Delete an existing member by its specified id in a specified club id
 
 - Require Authentication: true
-- Require proper authorization: Club must belong to the current user or the
+- Require proper authorization: Club must belong to the current user 
 - Request
 
   - Method: DELETE
