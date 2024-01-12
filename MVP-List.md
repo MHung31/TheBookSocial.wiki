@@ -24,7 +24,7 @@
 * Users can create a reaction for a specific comment
 * Users can delete the reaction 
 
-### Reading Position
+### Bookmark
 * Users can have their reading location saved for each book and will update the location as they read
 
 ### Friends
