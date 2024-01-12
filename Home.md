@@ -10,7 +10,7 @@ List of user stories for each feature and their respective acceptance criteria
 List of features needed for the minimum viable product, MVP
 
 ## [Database Schema](https://github.com/MHung31/Noveltary/wiki/Database-Schema)
-Schema of the SQLAlchemy database
+Schema of the PostgreSQL database
 
 ## [Wireframes](https://github.com/MHung31/Noveltary/wiki/Wireframes)
 Wireframes of the initial design of Noveltary
