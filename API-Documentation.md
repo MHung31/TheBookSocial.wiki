@@ -359,11 +359,11 @@ Add to favorite books of the current user.
 
   - Method: POST
   - URL: /api/session/favorites
-  - Body: 
+  - Body:
     ```json
     {
-      'user_id': 1,
-      'book_id': 2,
+      "user_id": 1,
+      "book_id": 2
     }
     ```
 
@@ -376,9 +376,10 @@ Add to favorite books of the current user.
 
     ```json
     {
-      'message': 'Successfully added to favorites
+      "message": "Successfully added to favorites"
     }
     ```
+
 ### Remove from Favorite books
 
 Remove from favorite books of the current user.
@@ -388,11 +389,11 @@ Remove from favorite books of the current user.
 
   - Method: DELETE
   - URL: /api/session/favorites
-  - Body: 
+  - Body:
     ```json
     {
-      'user_id': 1,
-      'book_id': 2,
+      "user_id": 1,
+      "book_id": 2
     }
     ```
 
@@ -405,7 +406,7 @@ Remove from favorite books of the current user.
 
     ```json
     {
-      'message': 'Successfully removed from favorites
+      "message": "Successfully removed from favorites"
     }
     ```
 
