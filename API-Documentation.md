@@ -350,6 +350,65 @@ Returns all the favorite books of the current user.
     }
     ```
 
+### Add to Favorite books
+
+Add to favorite books of the current user.
+
+- Require Authentication: true
+- Request
+
+  - Method: POST
+  - URL: /api/session/favorites
+  - Body: 
+    ```json
+    {
+      'user_id': 1,
+      'book_id': 2,
+    }
+    ```
+
+- Successful Response
+
+  - Status Code: 200
+  - Headers:
+    - Content-Type: application/json
+  - Body:
+
+    ```json
+    {
+      'message': 'Successfully added to favorites
+    }
+    ```
+### Remove from Favorite books
+
+Remove from favorite books of the current user.
+
+- Require Authentication: true
+- Request
+
+  - Method: DELETE
+  - URL: /api/session/favorites
+  - Body: 
+    ```json
+    {
+      'user_id': 1,
+      'book_id': 2,
+    }
+    ```
+
+- Successful Response
+
+  - Status Code: 200
+  - Headers:
+    - Content-Type: application/json
+  - Body:
+
+    ```json
+    {
+      'message': 'Successfully removed from favorites
+    }
+    ```
+
 ## Comments
 
 ### Get all comments for a book specified by id
