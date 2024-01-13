@@ -285,6 +285,38 @@ Returns all the books.
     }
     ```
 
+### Get book specified by id
+
+Returns full book specified by id
+
+- Require Authentication: false
+- Request
+
+  - Method: GET
+  - URL: /api/books/:bookId
+  - Body: none
+
+- Successful Response
+
+  - Status Code: 200
+  - Headers:
+    - Content-Type: application/json
+  - Body:
+
+    ```json
+    {
+      "Books": [
+        {
+          "id": 1,
+          "title": "Harry Potter",
+          "author": "J.K. Rowling",
+          "content": "Once upon a time...",
+          "preview": "image url"
+        }
+      ]
+    }
+    ```
+
 ### Get all Favorite books
 
 Returns all the favorite books of the current user.
