@@ -305,7 +305,7 @@ Returns full book specified by id
 
     ```json
     {
-      "Books": [
+      "Book_Details": [
         {
           "id": 1,
           "title": "Harry Potter",
