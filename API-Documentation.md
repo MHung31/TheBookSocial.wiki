@@ -463,7 +463,7 @@ Create and return a new comment for a book specified by id.
 - Require Authentication: true
 
   - Method: POST
-  - URL: /api/books/:bookId
+  - URL: /api/books/:bookId/comments
   - Headers:
     - Content-Type: application/json
   - Body:
@@ -607,6 +607,34 @@ Deletes an existing Comment.
 
 ## Bookmark
 
+### Get bookmark
+
+Get a reading position for the current user of book specified by id
+
+- Require Authentication: true
+
+  - Method: GET
+  - URL: /api/books/:bookId/bookmark
+  - Headers:
+    - Content-Type: application/json
+  - Body: None
+
+- Successful Response
+
+  - Status Code: 200
+  - Headers:
+    - Content-Type: application/json
+  - Body:
+
+    ```json
+    {
+      "id": 1,
+      "user_id": 2,
+      "book_id": 3,
+      "position": 603
+    }
+    ```
+
 ### Create bookmark
 
 Creates a reading position for the current user of book specified by id
@@ -614,7 +642,7 @@ Creates a reading position for the current user of book specified by id
 - Require Authentication: true
 
   - Method: Post
-  - URL: /api/books/:bookId/session-bookmark
+  - URL: /api/books/:bookId/bookmark
   - Headers:
     - Content-Type: application/json
   - Body:
@@ -845,7 +873,7 @@ Return all the clubs that the current user is a part of.
 - Request
 
   - Method: GET
-  - URL: /api/clubs/current
+  - URL: /api/session/clubs
   - Body: none
 
 - Successful Response
@@ -1101,7 +1129,7 @@ Delete an existing book by its specified id in a specified club id
 - Request
 
   - Method: DELETE
-  - URL: /api/clubs_books/:club_booksId
+  - URL: /api/clubs/:clubId/books/:bookId
   - Body: none
 
 - Successful Response
@@ -1113,7 +1141,7 @@ Delete an existing book by its specified id in a specified club id
 
     ```json
     {
-      "message": "Successfully deleted"
+      "message": "Book removed from club"
     }
     ```
 
@@ -1126,7 +1154,7 @@ Delete an existing book by its specified id in a specified club id
 
     ```json
     {
-      "message": "Club couldn't be found"
+      "message": "Club not found"
     }
     ```
 
@@ -1204,7 +1232,7 @@ Delete an existing member by its specified id in a specified club id
 - Request
 
   - Method: DELETE
-  - URL: /api/clubs_members/:club_booksId
+  - URL: /api/clubs/:clubId/members/:memberId
   - Body: none
 
 - Successful Response
