@@ -6,16 +6,16 @@ Noveltary serves as a space for users to read novels together with the added cap
 ## [User Stories](https://github.com/MHung31/TheBookSocial/wiki/User-Stories)
 List of user stories for each feature and their respective acceptance criteria
 
-## [MVP List](https://github.com/MHung31/Noveltary/wiki/MVP-List)
+## [MVP List](https://github.com/MHung31/TheBookSocial/wiki/MVP-List)
 List of features needed for the minimum viable product, MVP
 
-## [Database Schema](https://github.com/MHung31/Noveltary/wiki/Database-Schema)
+## [Database Schema](https://github.com/MHung31/TheBookSocial/wiki/Database-Schema)
 Schema of the PostgreSQL database
 
-## [Wireframes](https://github.com/MHung31/Noveltary/wiki/Wireframes)
+## [Wireframes](https://github.com/MHung31/TheBookSocial/wiki/Wireframes)
 Wireframes of the initial design of Noveltary
 
-## [API Documentation](https://github.com/MHung31/Noveltary/wiki/API-Documentation)
+## [API Documentation](https://github.com/MHung31/TheBookSocial/wiki/API-Documentation)
 API routes that return JSON and that will be used by the frontend routes for accessing the database from the backend
 
 ## [Redux States]
