@@ -1112,7 +1112,7 @@ Add a member to an existing Club
 
     ```json
     {
-      "user_id": 2
+      "user_id": 3
     }
     ```
 
