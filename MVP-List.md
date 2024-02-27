@@ -34,3 +34,8 @@
 ### Favorites
 * Users can add or remove books to favorites
 
+### Additional Functionality
+* Users can look up definitions of words by selecting words
+* Users can upload images of their profile image
+* Users can view a barchart of the reactions summary
+
