@@ -18,7 +18,7 @@ Wireframes of the initial design of Noveltary
 ## [API Documentation](https://github.com/MHung31/TheBookSocial/wiki/API-Documentation)
 API routes that return JSON and that will be used by the frontend routes for accessing the database from the backend
 
-## [Redux States](https://github.com/MHung31/TheBookSocial/wiki/Redux-State-Outline)
+## [Redux States](https://github.com/MHung31/TheBookSocial/wiki/Redux-States)
 An outline of how the redux store is set up
 
 ## [Front End Routes](https://github.com/MHung31/TheBookSocial/wiki/Frontend-Routes)
