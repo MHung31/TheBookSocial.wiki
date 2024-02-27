@@ -21,6 +21,6 @@ API routes that return JSON and that will be used by the frontend routes for acc
 ## [Redux States](https://github.com/MHung31/TheBookSocial/wiki/Redux-State-Outline)
 An outline of how the redux store is set up
 
-## [Front End Routes]
+## [Front End Routes](https://github.com/MHung31/TheBookSocial/wiki/Frontend-Routes)
 Routes that return an HTML page that the user can interact with
 
