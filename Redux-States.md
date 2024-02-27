@@ -1,4 +1,4 @@
-## Redux State Outline
+## Redux States
 
 ```
 books: {
